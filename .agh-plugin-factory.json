@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-status-rotator",
+  "canonicalId": "npm:dsh-status-rotator@0.39.0",
+  "sourceDigest": "sha256:159393af0a40a0848f6fdb1571fcfd1194cbd4d0e91b8384f5e7e8d65da59aa0",
+  "candidateDigest": "sha256:51a6c0c7ccc910db6d92dbde23587fa1f02bc61d1dad1486f3b1b8d4d1a2e16c"
+}
