@@ -1,0 +1,52 @@
+{
+  "client": {
+    "id": "status-rotator",
+    "entry": "./index.js",
+    "styles": [
+      "./index.css"
+    ],
+    "lifetime": "profile",
+    "slots": [],
+    "homeEntries": [
+      {
+        "id": "status-rotator",
+        "placement": "primary",
+        "navigation": {
+          "title": "状态轮播",
+          "titles": {
+            "zh-CN": "状态轮播",
+            "en": "Status rotator"
+          },
+          "icon": "sparkles",
+          "order": 64
+        }
+      }
+    ],
+    "publicConfig": {
+      "seedOnly": true,
+      "settings": {
+        "enabled": true,
+        "locale": "zh",
+        "intervalMs": 10000,
+        "typeSpeedMs": 30,
+        "longAfterMs": 60000,
+        "weightedRandom": true,
+        "antiRepeat": 3
+      },
+      "enabledPacks": [
+        "reverse-proxy",
+        "deepseek",
+        "western-ai",
+        "china-ai",
+        "coding",
+        "sysadmin",
+        "math-physics",
+        "slacking",
+        "internet-memes",
+        "daily"
+      ]
+    },
+    "services": [],
+    "projections": []
+  }
+}

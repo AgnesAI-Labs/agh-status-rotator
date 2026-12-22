@@ -1,0 +1,64 @@
+{
+  "name": "agh-status-rotator",
+  "version": "0.39.0",
+  "description": "Turn the workbench status line into a phase-aware phrase machine: 1670 meme phrases, typewriter reveal, rainbow gradient, bilibili-style danmaku and 14 theme packs, all editable from a studio page.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "01Virex",
+    "url": "https://github.com/01Virex"
+  },
+  "homepage": "https://github.com/01Virex/dsh-status-rotator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/01Virex/dsh-status-rotator.git"
+  },
+  "keywords": [
+    "agh-plugin",
+    "plugin",
+    "ui",
+    "status",
+    "status-label",
+    "rotator",
+    "typewriter",
+    "rainbow",
+    "phrase-bank",
+    "danmaku",
+    "meme"
+  ],
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "client",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-status-rotator/main",
+        "inject": [
+          "tools",
+          "slots"
+        ]
+      }
+    ],
+    "clientDescriptors": [
+      {
+        "rowId": "ext:agh-status-rotator/main",
+        "path": "./client/agnes.client.json"
+      }
+    ],
+    "provides": [
+      "tool",
+      "ui"
+    ]
+  }
+}
